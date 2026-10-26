@@ -1,0 +1,7 @@
+# Generado por el motor de Claude Code al cargar el mod
+.claude-plugin/types/
+tsconfig.json
+node_modules/
+*.log
+.env
+CLAUDE.md

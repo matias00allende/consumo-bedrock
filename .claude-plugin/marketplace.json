@@ -1,0 +1,12 @@
+{
+  "name": "consumo-bedrock",
+  "owner": { "name": "Matías Allende" },
+  "metadata": { "description": "Tablero de consumo de la sesión para Claude Code sobre Bedrock o API." },
+  "plugins": [
+    {
+      "name": "consumo-bedrock",
+      "source": "./",
+      "description": "Tablero de consumo de la sesión para Claude Code sobre Bedrock o API: contexto, tokens, caché, modelos, subagentes y herramientas."
+    }
+  ]
+}

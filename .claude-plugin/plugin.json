@@ -1,0 +1,8 @@
+{
+  "name": "consumo-bedrock",
+  "version": "1.0.0",
+  "description": "Tablero de consumo de la sesión: contexto, tokens, caché, modelos, subagentes y herramientas. Solo muestra datos que existen (sin plan Pro/Max).",
+  "author": { "name": "Matías Allende" },
+  "license": "MIT",
+  "keywords": ["mod", "consumo", "tokens", "bedrock", "contexto"]
+}
