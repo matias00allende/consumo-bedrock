@@ -116,4 +116,4 @@ MIT. Ver [LICENSE](LICENSE).
 ## Autor
 
 Matías Allende
-[LinkedIn](https://www.linkedin.com/in/matiasallende/) · matias00allende@users.noreply.github.com
+[LinkedIn](https://www.linkedin.com/in/matiasallende/) · [GitHub](https://github.com/matias00allende)
